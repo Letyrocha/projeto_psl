@@ -1,8 +1,8 @@
-# Projeto (troque pelo nome do sistema)
+# Projeto Chat para mudos
 
-<!-- TODO: uma frase sobre o que o sistema faz, e os integrantes do grupo. -->
+<!-- TODO: Um projeto de chat realizado pelos alunos Rafael e Letícia -->
 
-**Integrantes:** Nome 1, Nome 2, Nome 3
+**Integrantes:** Rafael Suzin, Letícia Rocha
 
 ## Estrutura
 
