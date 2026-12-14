@@ -1,0 +1,26 @@
+.
+|-- Makefile
+|-- PROTOCOLO.md
+|-- README.md
+|-- cli
+|   `-- main_cli.c
+|-- comum
+|   `-- protocolo.h
+|-- daemon
+|   |-- cliente.c
+|   |-- cliente.h
+|   |-- comandos.c
+|   |-- comandos.h
+|   |-- envio.c
+|   |-- envio.h
+|   |-- main_daemon.c
+|   |-- sessao.c
+|   `-- sessao.h
+|-- gui
+|   `-- main_gui.c
+|-- systemd
+|   `-- projetod.service.in
+`-- textos
+    |-- Versão final mensageiro.txt
+    |-- bug.md
+    `-- primeira_versão.md
